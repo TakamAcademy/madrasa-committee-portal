@@ -481,7 +481,7 @@
       'সানাবিয়্যাহ ১','সানাবিয়্যাহ ২','সানাবিয়্যাহ ৩','তাখাসসুস ১','তাখাসসুস ২','কিতাব বিভাগ ১','কিতাব বিভাগ ২','কিতাব বিভাগ ৩','দাওরায়ে হাদিস','বিশেষ বিভাগ'
     ];
     USERS.teacher_01 = { id: 'TCH-001', name: DEMO_TEACHER_NAMES[0], role: 'শ্রেণিশিক্ষক', panelTitle: 'শিক্ষক প্যানেল', phone: '01712-10001', term: `শ্রেণিশিক্ষক — ${DEMO_CLASS_NAMES[0]}`, menus: ACADEMIC_MENUS.teacher };
-    USERS.mushrif = { id:'MSH-001', name:'মাওলানা আব্দুল হাই', role:'মুশরেফ (আবাসিক দায়িত্ব)', panelTitle:'মুশরেফ প্যানেল', phone:'01712-200001', term:'আবাসিক বিভাগের দায়িত্বপ্রাপ্ত', menus:ACADEMIC_MENUS.mushrif };
+    USERS.mushrif = { id:'MSH-001', name:'-', role:'মুশরেফ (আবাসিক দায়িত্ব)', panelTitle:'মুশরেফ প্যানেল', phone:'01712-200001', term:'আবাসিক বিভাগের দায়িত্বপ্রাপ্ত', menus:ACADEMIC_MENUS.mushrif };
     USERS.gatekeeper_1 = { id:'GATE-001', name:'আব্দুল করিম', role:'গেটকিপার', panelTitle:'গেটকিপার প্যানেল', phone:'01712-300001', term:'গেটকিপার — ১', sharedAccountGroup:'gatekeepers', menus:ACADEMIC_MENUS.gatekeeper };
     USERS.gatekeeper_2 = { id:'GATE-002', name:'আব্দুর রহিম', role:'গেটকিপার', panelTitle:'গেটকিপার প্যানেল', phone:'01712-300002', term:'গেটকিপার — ২', sharedAccountGroup:'gatekeepers', menus:ACADEMIC_MENUS.gatekeeper };
     // আপাতত একটি ডেমো Guardian login থাকবে; একটি শ্রেণির ১০ শিক্ষার্থীর তথ্য বেছে দেখা যাবে।
@@ -7446,7 +7446,7 @@ function getActiveMenusForRole(role) {
               id: 'GE-102', studentId: s1.id, studentName: s1.name, className: s1.className,
               reason: 'পারিবারিক কাজে বাড়ি যাওয়া', expectedReturn: 'আগামীকাল সকাল ৮:০০টা',
               requestedBy: USERS.teacher_01?.name || 'মাওলানা আব্দুল্লাহ',
-              status: 'approved', approvedBy: USERS.mushrif?.name || 'মাওলানা আব্দুল হাই',
+              status: 'approved', approvedBy: USERS.mushrif?.name || '-',
               approvedRole: 'মুশরেফ', exitedAt: '', createdAt: '২৫ ডিসেম্বর ২০২৬, সকাল ১০:০০'
             }
           ],
